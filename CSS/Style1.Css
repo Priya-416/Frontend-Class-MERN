@@ -1,0 +1,27 @@
+.container{
+    height: 900px;
+    width: 1200px;
+    border: 1px solid black;
+    display: flex;
+    gap: 20px 60px;
+    align-content: center;
+    justify-content: center;
+    flex-direction: column;
+    flex-wrap:wrap ;
+    flex-flow: row wrap;
+   
+}
+.items{
+    order: 1;
+}
+.items{
+    order: 2;
+}
+.item{
+    height: 92px;
+    width: 92px;
+    background-color: blue;
+    font-size: 40px;
+    color: white;
+   
+}

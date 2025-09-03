@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+    <style>
+        body {
+            text-align: center;
+        }
+    </style>
+    <script>
+        function Submit() {
+            alert("Form Submitted Successfully");
+        }
+    </script>
+</head>
+
+<body>
+    <form>
+        <fieldset>
+            <legend>Registration Form</legend>
+            <label for="fname">First_Name</label>
+            <input type="text" id="fname" name="fname">
+            <br><br>
+            <label for="lname">Last_Name</label>
+            <input type="text" id="lname" name="lname">
+            <br><br>
+            <label for="pnumber">Phone_Number</label>
+            <input type="number" id="pnumber" name="pnumber">
+            <br><br>
+            <label for="dob">Date_Of_Birth</label>
+            <input type="date" id="dob" name="dob">
+            <br><br>
+            <label for="Add">Address</label>
+            <input type="text" id="Add" name="Add">
+            <br><br>
+            <label for="Enroll">Enrollment_Number</label>
+            <input type="text" name="Enroll" id="Enroll">
+            <br><br>
+            <label for="Branch">Branch</label>
+            <input type="text" id="Branch" name="Branch">
+            <br><br>
+            <label for="Year">Year</label>
+            <input type="number" id="Year" name="Year">
+            <br><br>
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email">
+            <br><br>
+             <label for="Pass">Password</label>
+            <input type="Pass" id="Pass" name="Pass">
+            <br><br>
+
+            Gender
+            <br>
+            br
+            <input type="radio" value="M" name="Gender" >Male
+            <br>
+            <input type="radio" value="F" name="Gender" >Female
+            <br>
+            <input type="radio" value="0" >Others
+            <br><br>
+            blood group
+            <select>
+                <option>Select</option>
+                <option>A</option>
+                <option>AB</option>
+                <option>B</option>
+                <option>C</option>
+            </select><br><br>
+            Department
+            <input type="radio">Cse
+            <input type="radio">EEE
+            <input type="radio">BBA
+            <br><br>
+
+            Courses
+            <span>c <input type="checkbox"></span>
+            <span>C++<input type="checkbox"></span>
+            <span>Java<input type="checkbox"></span>
+            <span>MernStack<input type="checkbox"></span>
+            <span>AI <input type="checkbox"></span>
+            <span>Asp.net<input type="checkbox"></span>
+
+            <label>DOB:-</label><input type="file"><br><br>
+            <label>Color:-</label><input type="color"><br><br>
+            <label>Progress:-</label><input type="Progress"><br><br>
+
+            <label>Photo</label>
+            <input type="file">
+            <br><br>
+
+            <button onclick="Submit()">Submit</button>
+
+        </fieldset>
+    </form>
+</body>
+
+</html>

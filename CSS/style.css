@@ -1,0 +1,23 @@
+.container{
+    height: 700px;
+    width: 2200px;
+   border: 10px solid red;
+   display: flex;
+   gap: 20px;
+    
+   /* align-items: flex-end;
+   align-items: flex-start; */ 
+align-items: center;
+   justify-content:center;
+   /* flex-direction: column-reverse; */
+   flex: wrap;
+   
+}
+.items{
+    height: 200px;
+    width: 200px;
+    background-color: yellow;
+    font-size: 60px;
+    color: red;
+ 
+}

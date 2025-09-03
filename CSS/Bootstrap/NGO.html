@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NGO Website</title>
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.0.0/dist/css/bootstrap.min.css" integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous">
+
+<script src="https://code.jquery.com/jquery-3.2.1.slim.min.js" integrity="sha384-KJ3o2DKtIkvYIK3UENzmM7KCkRr/rE9/Qpg6aAZGJwFDMVNA/GpGFF93hXpG5KkN" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/popper.js@1.12.9/dist/umd/popper.min.js" integrity="sha384-ApNbgh9B+Y1QKtv3Rn7W3mgPxhU9K/ScQsAP7hUibX39j7fakFPskvXusvfa0b4Q" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.0.0/dist/js/bootstrap.min.js" integrity="sha384-JZR6Spejh4U02d8jOt6vLEHfe/JQGiRRSQQxSfFWpi1MquVdAyjUar5+76PVCmYl" crossorigin="anonymous"></script>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+
+<style>
+  .project-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;           /* image aur text ke beech ka gap */
+  margin-bottom: 15px; /* har row ke beech gap */
+}
+
+.project-item img {
+  background: white; 
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.project-item span {
+  font-weight: bold;
+  color: #222;
+  font-size: 16px;
+}
+
+</style>
+
+
+</head>
+<div>
+    <div class="container-fluid">
+<div class="row">
+    <div class="col-sm-4 bg-primary">
+        <img src="ngo.avif" height="56px" width="106px" alt="">
+    </div>
+<div class="col-sm-8 p-0">
+    <!-- navbar Start -->
+<nav class="navbar navbar-expand-lg navbar-light bg-primary">
+  <a class="navbar-brand" href="#">HOME</a>
+  <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+    <span class="navbar-toggler-icon"></span>
+  </button>
+
+  <div class="collapse navbar-collapse" id="navbarSupportedContent">
+    <ul class="navbar-nav mr-auto">
+      <li class="nav-item active">
+        <a class="nav-link" href="About.html">ABOUT US<span class="sr-only">(current)</span></a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="Donation.html">DONATION</a>
+      </li>
+     
+      <li class="nav-item dropdown">
+        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+          Dropdown
+        </a>
+        <div class="dropdown-menu" aria-labelledby="navbarDropdown">
+          <a class="dropdown-item" href="#">MEDIA CENTER</a>
+          <a class="dropdown-item" href="#">CONTACT US</a>
+          <div class="dropdown-divider"></div>
+          <a class="dropdown-item" href="#">Something else here</a>
+        </div>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link disabled" href="#">Disabled</a>
+      </li>
+    </ul>
+    <form class="form-inline my-2 my-lg-0">
+      <input class="form-control mr-sm-2" type="search" placeholder="Search" aria-label="Search">
+      <button class="btn btn-outline-success my-2 my-sm-0" type="submit">Search</button>
+    </form>
+  </div>
+</nav>
+
+
+</div>
+
+
+</div>
+<!-- Navbar End -->
+<!-- Slider Start -->
+ <div class="row">
+    <div class="col-sm-12 p-0">
+        <div id="carouselExampleIndicators" class="carousel slide" data-ride="carousel">
+  <ol class="carousel-indicators">
+    <li data-target="#carouselExampleIndicators" data-slide-to="0" class="active"></li>
+    <li data-target="#carouselExampleIndicators" data-slide-to="1"></li>
+    <li data-target="#carouselExampleIndicators" data-slide-to="2"></li>
+  </ol>
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img class="d-block w-100" src="slid2.jpg"   height="400px" width="100%" alt="First slide">
+    </div>
+    <div class="carousel-item">
+      <img class="d-block w-100" src="slid3.webp"  height="400px" width="100%" alt="Second slide">
+    </div>
+    <div class="carousel-item">
+      <img class="d-block w-100" src="slid5.jpg" height="400px" width="100%" alt="Third slide">
+    </div>
+  </div>
+  <a class="carousel-control-prev" href="#carouselExampleIndicators" role="button" data-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="sr-only">Previous</span>
+  </a>
+  <a class="carousel-control-next" href="#carouselExampleIndicators" role="button" data-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="sr-only">Next</span>
+  </a>
+</div>
+    </div>
+ </div>
+ <!-- Slider End -->
+
+<!-- Four card start-->
+<div class="row "style="background-color: rgb(238, 229, 229);" >
+    <div class="col-sm-12" >
+        <h3 style="text-align: center;">Our Services</h3>
+    </div>
+</div>
+
+
+
+<div class="row" style="background-color: rgb(238, 229, 229);">
+          
+    <div class="col-sm-3">
+        <br><br>
+      <center> <img src="ngo4.jpg" style="border-radius: 50%; height: 150px; width: 150px;" alt=""><br><br>
+        <h5>Web Design</h5><br>
+        <p style="font-weight: bold; font-family: 'Times New Roman', Times, serif; text-align: justify;justify-content: center;">Web design involves creating the visual elements and layout of a website, while coding involves translating these designs into a functional website using programming languages like HTML, CSS, and JavaScript. Typically, dedicated web developers translate the designs to code.</p>
+    </center>
+    </div>
+    <div class="col-sm-3">
+          <br><br>
+   <center> <img src="ngo5.jpg" style="border-radius: 50%; height: 150px; width: 150px;" alt="">
+<br><br>
+<h5>Search Organization</h5>
+<br><p style="font-weight: bold; font-family: 'Times New Roman', Times, serif; text-align: justify;justify-content: center;">Search Organization is a non-profit software-based NGO dedicated to empowering communities through technology and innovation. We focus on creating digital solutions that address social challenges in education, healthcare, and rural development.</p></center>
+    </div>
+    <div class="col-sm-3">
+          <br><br>
+    <center> <img src="ngo6.jpg" style="border-radius: 50%; height: 150px; width: 150px;" alt="">
+    <br><br>
+<h5>Digital Marketing</h5>
+<br>
+<p style="font-weight: bold; font-family: 'Times New Roman', Times, serif; text-align: justify;justify-content: center;">Digital Marketing NGO is a non-profit initiative that helps small businesses, social causes, and community projects grow through the power of digital platforms. We provide free and affordable digital marketing support such as social media management.</p></center>
+     </div>
+     <div class="col-sm-3">
+          <br><br>
+     <center> <img src="ngo7.jpg" style="border-radius: 50%; height: 150px; width: 150px;" alt="">
+     <br><br>
+<h5>Social Media</h5><br>
+<p style="font-weight: bold; font-family: 'Times New Roman', Times, serif; text-align: justify;justify-content: center;">Social Media is a digital platform that connects people worldwide, allowing them to share ideas, information, and experiences instantly.It helps individuals, businesses, and organizations build relationships, promote their work, and reach larger audiences.</p></center>
+     </div>
+    </div>
+   
+   <!-- Four Card End -->
+
+   <div class="row" style="background-color: #fdcba3;; padding-top: 10px; padding-left: 20px;">
+    <h3>Our Portfolio Awesome</h3>
+   </div>
+
+<div class="row" style="height: 100%; background: #fdcba3;">
+
+       <div class="col-sm-4">
+        <br><br><br>
+<center><img src="slid6.jpg" height="300px" width="300px" alt="" style="border: 5px solid white;">
+<br><br>
+<h5 style="font-weight: bold;">Community Development Projects</h5><br>
+
+<p style="font-size: 20px; color: black; font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif; text-align: justify;justify-content: center;">
+  “Our Community Development Projects focus on improving education, healthcare, and livelihood opportunities in rural and urban areas.”“We work hand-in-hand with local communities to create sustainable solutions that bring long-term growth and self-reliance.”“Through skill development, awareness drives, and support programs, we empower people to build a better future together.”
+</p></center>
+       </div>
+       <div class="col-sm-4">
+ <br><br><br>
+<center><img src="slid7.jpg" height="300px" width="300px" alt="" style="border: 5px solid white;">
+<br><br>
+<h5 style="font-weight: bold;">Educational Workshops</h5><br>
+<p style="font-size: 20px;font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif; text-align: justify;justify-content: center;">
+“Our Educational Workshops are designed to enhance learning beyond classrooms. We focus on digital literacy, skill development, and awareness programs that prepare students and communities for a brighter future.” “Through interactive sessions, training modules, and practical activities, we aim to empower individuals with the knowledge and confidence needed to face real-world challenges.”
+</p></center>
+       </div>
+       <div class="col-sm-4">
+ <br><br><br>
+<center><img src="slid8.jpg" height="300px" width="300px" alt="" style="border: 5px solid white;"><br><br>
+<h5 style="font-weight: bold;">Healthcare & Awareness Drives</h5><br>
+
+<p style="font-size: 20px; font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif; text-align: justify;justify-content: center;">
+ “Our Healthcare and Awareness Drives aim to provide accessible medical support and spread awareness about important health issues in underserved communities.”
+
+ “We organize free health camps, blood donation drives, and awareness sessions on hygiene, nutrition, and disease prevention.”
+
+ “By reaching out to rural and urban areas, we work to improve overall well-being, encourage healthy lifestyles, and ensure that people get the right guidance at the right time.”
+</p></center>
+       </div>
+    </div>
+
+    <!-- WE offer -->
+
+    <div class="row">
+    <div class="col-sm-12" style="background-color:rgb(238, 229, 229);;">
+      <br>
+      <center><h2>What We Offer</h2>
+    <p style="font-weight: bold; text-align: center;">“A Software NGO is a non-profit organization that uses technology and software solutions to solve social challenges.”<br>“We develop digital tools, mobile apps, and online platforms to support education, healthcare, and community development.”</p></center>
+
+    </div>
+
+    </div>
+
+
+    <div class="row" style="background-color:rgb(238, 229, 229);">
+      <div class="col-sm-3">
+        <br>
+      <center> <h4 style="font-weight: bold; text-align: center ;">Web Design</h4><br><p style="font-weight: bold; text-align: justify; justify-content: center;">“Web Design is the art of creating attractive and user-friendly websites that connect people with information.”
+
+<br> “It focuses on layout, colors, and visuals to ensure smooth navigation and better user experience.”</p></center>
+      </div>
+      <div class="col-sm-3">
+ <br>
+      <center> <h4 style="font-weight: bold; text-align: center ;">Search Organization</h4><br><p style="font-weight: bold; text-align: justify;justify-content: center;">“Search Organization is a Karnataka-based non-profit established in 2013, working across Education, Health, Livelihoods, Gender Equality, Child & Youth Development, and Human Rights.”</p></center>
+      </div>
+      <div class="col-sm-3">
+ <br>
+      <center> <h4 style="font-weight: bold; text-align: center;">Online Shop</h4><br><p style="font-weight: bold;text-align: justify; justify-content: center;">“An Online Shop is a digital marketplace where customers can browse, select, and purchase products from the comfort of their homes.”</p></center>
+      </div>
+      <div class="col-sm-3">
+ <br>
+      <center> <h4 style="font-weight: bold; text-align: center ;">Social Media</h4><br><p style="font-weight: bold; text-align: justify 5;justify-content: center; ">“Social Media is a digital platform that connects people across the world to share ideas, information, and experiences instantly.”</p></center>
+      </div>
+
+   
+    </div>
+
+    <div class="row"  style="background-color:rgb(238, 229, 229);">
+      <div class="col-sm-12">
+        <hr style="background-color: red">
+      </div>
+
+    </div>
+    <div class="row" style="background-color: rgb(238, 229, 229);">
+         <div class="col-sm-12">
+         <center> <h2>Testimonials</h2></center>
+         </div>
+    </div>
+
+    <div class="row" style="background-color: rgb(238, 229, 229);">
+            <div class="col-sm-12">
+              <center><p style="font-weight: bold;">Testimonials are words of appreciation and feedback shared by people who have experienced our services or supported our mission <br>They reflect the trust, satisfaction, and positive impact we have created in the lives of individuals and communities.</p></center>
+            </div>
+
+    </div>
+
+    <div class="row" style="background-color: rgb(238, 229, 229);">
+
+      <br>
+      <br><br>
+              <div class="col-sm-4"></div>
+              <div class="col-sm-1">
+                <br><br><br>
+                     <img src="slid1.jpg" height="100" width="100" style="border-radius: 70%;" alt="">
+              </div>
+              <div class="col-sm-1">
+                <br><br><br>
+             <img src="slid5.jpg"  height="100" width="100" style="border-radius: 70%;" alt="">
+              </div>
+              <div class="col-sm-1">
+                <br><br><br>
+              <img src="slid8.jpg"  height="100" width="100" style="border-radius: 70%;" alt=""><br><br>
+              </div>
+              <div class="col-sm-5"></div>
+
+    </div>
+    <!-- Footer Start -->
+<div class="row bg-primary" >
+  <div class="col-sm-3">
+    <center><h4 style="padding-top: 20px;">BAD FEEDS</h4><br>
+    
+    <p style="text-align: left;">Bad feeds refer to poor-quality or misleading information shared online. <br> <br><hr style="background-color: gray;"><br>
+    They often contain false, incomplete, or irrelevant content that can confuse readers. <hr><br></p>
+    </center>
+  </div>
+  <div class=" col-sm-3">
+    <center><h4  style="padding-top: 20px;">NEWSLETTER</h4><br>
+    <p style="text-align: left;">A newsletter is a regular publication shared via email or print to keep people informed. <hr style="background-color: gray;"></p><br>
+  <input type="text"><br><br>
+<button style="background-color: red; margin-left: 100px; ">Submit</button></center>
+  </div>
+
+
+<div class="col-sm-3">
+  <h4 style="padding-top: 20px; text-align: center;">RECENT PROJECTS</h4>
+  <br>
+
+  <div class="project-item">
+    <img src="slid1.jpg" height="50px" width="50px" alt="">
+    <span>Web Development</span>
+  </div>
+
+  <div class="project-item">
+    <img src="slid2.jpg" height="50px" width="50px" alt="">
+    <span>Mobile App</span>
+  </div>
+
+  <div class="project-item">
+    <img src="slid5.jpg" height="50px" width="50px" alt="">
+    <span>E-commerce</span>
+  </div>
+</div>
+<div class="col-sm-3">
+    <center><h4  style="padding-top: 20px;">CONTACTS</h4><br>
+<i class="fa-solid fa-phone-volume"></i><span> +918604199815</span><br><br>
+<i class="fa-solid fa-envelope"></i><span> namansingh@gmail.com</span><br><br>
+<i class="fa-solid fa-location-dot"></i><span>Sector-E, Shantipuram,Phaphamau,Prayagraj, Uttar Pradesh Pincode:-211013</span>
+
+
+    </center>
+  </div>
+  
+  </div>
+</div>
+</div>
+</body>
+</html>

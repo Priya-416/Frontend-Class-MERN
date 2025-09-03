@@ -1,0 +1,139 @@
+ .container {
+     height: 800px;
+     width: 800px;
+     background-color: aqua;
+     margin: 10px;
+    
+ }
+ .box1, .box3 {
+     height: 300px;
+     width: 100%;
+     background-color: bisque;
+ }
+ .box2 {
+     height: 200px;
+     width: 100%;
+     background-color: white;
+ }
+ .gr {
+     height: 100%;
+     width: 300px;
+     background-color: green;
+     float: left;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+ }
+ .p1 {
+     height: 100%;
+     width: 200px;
+     background-color: white;
+     float: left;
+ }
+ .yr {
+     height: 100%;
+     width: 300px;
+     background-color: yellow;
+     float: left;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+ }
+ .g {
+     height: 100%;
+     width: 300px;
+     background-color: red;
+     float: left;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+ }
+ .p {
+     height: 100%;
+     width: 200px;
+     background-color: white;
+     float: left;
+ }
+ .y {
+     height: 100%;
+     width: 300px;
+     background-color: blue;
+     float: left;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+ }
+ .N{
+  height: 200px;
+  width: 300px;
+  background-color: bisque;
+  float: left;
+ }
+ .P{
+ border: 100px solid;
+    border-color: yellow blue red green;
+    float: left;
+  
+ }
+ .A{
+height: 200px;
+  width: 300px;
+  background-color: bisque;
+  float: left;
+ }
+ .pr1{
+    height: 100%;
+    width: 65px;
+    border: 1px solid;
+    float: left;
+    
+ }
+ .NP1{
+          height: 67px;
+          width: 100%;
+          border: 1px solid;
+ }
+ .mainbox{
+    height: 70%px;
+    width: 70%;
+    background-color: white;
+    border-radius: 10px;
+    transform: rotate(45deg);
+    display: grid;
+    /* grid-template-columns: (2,fr); */
+
+ }
+ 
+ .btn1,.btn2,.btn3,.btn4{
+   height: 50px;
+   width: 50px;
+   border-radius: 50%;
+   display: grid;
+   grid-template-columns: repeat(2,fr);
+   
+ }
+ .btn1{
+    background-color: green;
+ }
+ .btn2{
+    background-color: yellow;
+
+ }
+ .btn3{
+    background-color: red;
+ }
+ .btn4{
+    background-color: blue;
+ }
+ .c1{
+    height: 50px;
+    width: 100%;
+    border: 1px solid black;
+    float: left;
+ }
+.c2{
+    height: 100%;
+    width: 50px;
+    border:1px solid black;
+    float: left;
+}

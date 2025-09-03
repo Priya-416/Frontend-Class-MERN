@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   
+    <title>Bounceboll</title>
+    <style>
+        .container{
+            height: 100px;
+            width: 80%;
+           border-right: 5px solid black;
+        }
+        .Ball{
+            height: 100px;
+            width: 100px;
+            border-radius: 70%;
+            background: red;
+            position: relative;
+            animation: Bounce 11s infinite ease-in-out;
+        
+        }
+        @keyframes Bounce{
+            /* 0%,100%{top: 0;}
+            50%{top: 100px;} */
+             0%,100%{left: 90%;}
+            50%{left:90px;}
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+    <div class="Ball"></div>
+    </div>
+    
+</body>
+</html>

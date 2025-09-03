@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu</title>
+    <style>
+        *{
+            margin: 0px;
+            padding: 0px;
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        ul li {
+            height: 50px;
+            width: 300px;
+            background: yellow;
+            float: left;
+            text-align: center;
+        }
+
+        ul li a {
+            text-decoration: none;
+            line-height: 50px;
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        ul li a:hover {
+            background: red;
+            color: white;
+            display: block;
+        }
+
+        ul ul {
+            display: none;
+        }
+
+        ul li:hover>ul {
+            display: block;
+        }
+
+        ul ul ul {
+            margin-left: 150px;
+        }
+    </style>
+</head>
+
+<body>
+    <ul>
+        <li><a href="http://127.0.0.1:5500/12.html">HOME</a></li>
+        <li><a href="http://127.0.0.1:5500/audio.html">ABOUT US</a></li>
+        <li><a href="">GALLERY</a>
+           
+            <ul>
+                <li><a href="">Img Gallery</a></li>
+                <li><a href="">Video Gallery</a>
+                    <ul>
+                        <li><a href=""></a>MOVIE</li>
+                        <li><a href=""></a>SONG</li>
+                    </ul>
+                </li>
+            </ul>
+        </li>
+        <li><a href="">CONTACT US</a></li>
+       
+    </ul>
+</body>
+
+</html>

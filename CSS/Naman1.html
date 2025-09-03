@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flip Flop Card</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Lato&family=Poppins:wght@300&family=Tinos&display=swap');
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Poppins", sans-serif;
+        }
+
+        section {
+            position: relative;
+            min-height: 100vh;
+            width: 100%;
+            background: #121321;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #fff;
+            perspective: 1000px;
+        }
+
+        section::before {
+            content: "";
+            position: absolute;
+            height: 240px;
+            width: 240px;
+            border-radius: 50%;
+            transform: translate(-150px, -100px);
+            background: linear-gradient(90deg, #9c27b0, #f3f5f5);
+        }
+
+        section::after {
+            content: "";
+            position: absolute;
+            height: 240px;
+            width: 240px;
+            border-radius: 50%;
+            transform: translate(150px, 100px);
+            background: linear-gradient(90deg, #9c27b0, #f3f5f5);
+        }
+
+        .container {
+            height: 225px;
+            width: 375px;
+            position: relative;
+            z-index: 1;
+            transition: 0.6s;
+            transform-style: preserve-3d;
+        }
+
+        .container:hover {
+            transform: rotateY(180deg);
+        }
+
+        .card {
+            position: absolute;
+            height: 100%;
+            width: 100%;
+            padding: 25px;
+            border-radius: 25px;
+            backdrop-filter: blur(25px);
+            box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px,
+                        rgba(0, 0, 0, 0.12) 0px -12px 30px,
+                        rgba(0, 0, 0, 0.12) 0px 4px 6px,
+                        rgba(0, 0, 0, 0.17) 0px 12px 13px,
+                        rgba(0, 0, 0, 0.09) 0px -3px 5px;
+            background: rgba(255, 255, 255, 0.1);
+            backface-visibility: hidden;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .front-face header,
+        .front-face .logo {
+            display: flex;
+            align-items: center;
+        }
+
+        .front-face header {
+            justify-content: space-between;
+        }
+
+        .front-face .logo img {
+            height: 40px;
+            margin-right: 10px;
+        }
+
+        h5 {
+            font-size: 16px;
+            font-weight: 400;
+        }
+
+        .chip {
+            width: 50px;
+        }
+
+        .card-details {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+            margin-top: 30px;
+        }
+
+        h5.number {
+            font-size: 18px;
+            letter-spacing: 1px;
+        }
+
+        h5.name {
+            margin-top: 15px;
+        }
+
+        .back-face {
+            transform: rotateY(180deg);
+            padding: 15px 25px 25px;
+            border: none;
+        }
+
+        .back-face h6 {
+            font-size: 10px;
+            font-weight: normal;
+        }
+
+        .magnetic-strip {
+            position: absolute;
+            top: 40px;
+            left: 0;
+            height: 45px;
+            width: 100%;
+            background: #000;
+        }
+
+        .signature {
+            display: flex;
+            justify-content: flex-end;
+            align-items: center;
+            margin-top: 80px;
+            height: 40px;
+            width: 80%;
+            border-radius: 6px;
+            background-color: #fff;
+            color: #000;
+            padding: 5px 10px;
+            font-weight: bold;
+        }
+
+        .back-face h5 {
+            margin-top: 20px;
+            font-size: 12px;
+            line-height: 1.5;
+        }
+    </style>
+</head>
+<body>
+    <section>
+        <div class="container">
+            <!-- Front Face -->
+            <div class="card front-face">
+                <header>
+                    <span class="logo">
+                        <img src="Images/d2.jpg" alt="Logo">
+                        <h5>Master Card</h5>
+                    </span>
+                    <img src="Images/d1.jpg" alt="Chip" class="chip">
+                </header>
+                <div class="card-details">
+                    <div class="name-number"> 
+                        <h6>Card Number</h6>
+                        <h5 class="number">8604 1998 1500 1234</h5>
+                        <h5 class="name">Priya Singh</h5>
+                    </div>
+                    <div class="valid-date">
+                        <h6>Valid Date</h6>
+                        <h5>05/27</h5>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Back Face -->
+            <div class="card back-face">
+                <h6>For Customer Service Call 8604199815 or Email: master@gmail.com</h6>
+                <span class="magnetic-strip"></span>
+                <div class="signature"><i>005</i></div>
+                <h5>
+                    This is a sample Visa/MasterCard flip design with a 3D hover effect. The back side contains security info and extra card details.
+                </h5>
+            </div>
+        </div>
+    </section>
+</body>
+</html>

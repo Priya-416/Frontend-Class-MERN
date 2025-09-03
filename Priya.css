@@ -1,0 +1,124 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+/* ===== Header Section ===== */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #1e3a8a; /* Royal Blue */
+  padding: 10px 20px;
+  border-radius: 8px;
+}
+
+/* Logo Box */
+.logo {
+  width: 100px;
+  height: 50px;
+  background-color: #1e3a8a; /* Same as header */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: bold;
+  font-size: 20px;
+}
+
+/* Menu Section */
+.menu nav {
+  display: flex;
+  gap: 20px;
+}
+
+.menu li {
+  list-style: none;
+}
+
+.menu a {
+  text-decoration: none;
+  color: white;
+  font-size: 18px;
+  font-weight: 600;
+  padding: 8px 12px;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+.menu a:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+  color: #e0e7ff;
+}
+
+/* Icon Box */
+.icon {
+  width: 50px;
+  height: 50px;
+  background-color: #1e3a8a; /* Same as header */
+}
+
+/* ===== Hero Section ===== */
+.Hero {
+  height: 400px;
+  width: 100%;
+  background-color: #1e3a8a; /* Blue background */
+  border: 2px solid black;
+}
+
+.Hero img {
+  height: 100%;
+  width: 100%;
+}
+
+/* ===== Slider Section ===== */
+.slider {
+  height: 100%;
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+  border: 2px solid #1e3a8a; /* Blue border */
+}
+
+.slides {
+  display: flex;
+  height: 100%;
+  width: 1200px;
+  animation: slide 4s infinite;
+}
+
+.slides img {
+  height: 300px;
+  width: 100%;
+  flex-shrink: 0;
+}
+
+@keyframes slide {
+  0% {
+    transform: translateX(0);
+  }
+  20% {
+    transform: translateX(0);
+  }
+  25% {
+    transform: translateX(-100%);
+  }
+  45% {
+    transform: translateX(-100%);
+  }
+  50% {
+    transform: translateX(-200%);
+  }
+  70% {
+    transform: translateX(-200%);
+  }
+  75% {
+    transform: translateX(-300%);
+  }
+  95% {
+    transform: translateX(-300%);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}

@@ -1,0 +1,172 @@
+!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard</title>
+
+  <!-- Bootstrap 5.0.2 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.min.js"></script>
+
+  <style>
+    .navbar-toggler-icon {
+      background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30' 
+      xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='rgba%280,0,0,0.7%29' 
+      stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' 
+      d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+    }
+
+.offcanvas.offcanvas-start {
+  width: 50px !important;  
+}
+
+#b1{
+    margin-top: 10px
+}
+
+body{
+    overflow: hidden;
+}
+  </style>
+</head>
+<body>
+  <nav class="navbar navbar-light bg-light fixed-top">
+    <div class="container-fluid">
+
+     
+      <button class="navbar-toggler me-2" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Brand -->
+      <a class="navbar-brand" href="#">My Dashboard</a>
+
+      <!-- Offcanvas Sidebar -->
+      <div class="offcanvas offcanvas-start" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel">
+        <div class="offcanvas-header">
+          <h5 class="offcanvas-title" id="offcanvasNavbarLabel">Menu</h5>
+          <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body">
+          <!-- ✅ Fixed extra " issue -->
+          <ul class="navbar-nav m-2">
+            <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="#">Link</a></li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" id="dropdownMenu" role="button" data-bs-toggle="dropdown" aria-expanded="false">Dropdown</a>
+              <ul class="dropdown-menu" aria-labelledby="dropdownMenu">
+                <li><a class="dropdown-item" href="#">Action</a></li>
+                <li><a class="dropdown-item" href="#">Another action</a></li>
+                <li><hr class="dropdown-divider"></li>
+                <li><a class="dropdown-item" href="#">Something else here</a></li>
+              </ul>
+            </li>
+          </ul>
+          <form class="d-flex mt-3">
+            <input class="form-control me-2" type="search" placeholder="Search">
+            <button class="btn btn-outline-success" type="submit">Search</button>
+          </form>
+        </div>
+      </div>
+
+    </div>
+  </nav>
+
+<br>
+<br>
+
+
+  <div class="row">
+    <div class="col-sm-4"></div>
+    <div class="col-sm-8">
+        <div class="row">
+            
+            <div class="col-sm-4">
+                <br><br>
+                  <div class="box1" style="height: 150px; width:230px;border:0px solid ;border-radius:5px;background-color:#2B9BE6">
+             <p style="padding-top: 9px;padding-left:10px;font-weight:bold;color:white;font-size:20px">Sign ups</p>
+                    
+
+            <p style="text-align: right;padding-right: 20px; font-weight:bold;color:white;font-size:30px">114</p>
+
+            <p style="text-align: right; font-weight:bold;color:white;padding-right:10px">+25%<span style="color: rgb(241, 221, 221);">from last month</span></p>
+                    </div> 
+
+                </div>
+            <div class="col-sm-4">
+<br><br>  <div class="box1" style="height: 150px; width:230px;border:0px solid ;border-radius:5px;background-color:#3B6645">
+     <p style="padding-top: 9px;padding-left:10px;font-weight:bold;color:white;font-size:20px">Revenue</p>
+                    
+
+            <p style="text-align: right;padding-right: 20px; font-weight:bold;color:white;font-size:30px">$25,541</p>
+
+            <p style="text-align: right; font-weight:bold;color:white;padding-right:10px">+17.5%<span style="color: rgb(241, 221, 221);">from last month</span></p>
+    
+    
+    </div> 
+
+                </div>
+            <div class="col-sm-4">
+                <br><br>
+                    <div class="box1" style="height: 150px; width:230px;border:0px solid ;border-radius:5px;background-color:red">
+                         <p style="padding-top: 9px;padding-left:10px;font-weight:bold;color:white;font-size:20px">Open tickets</p>
+                    
+
+            <p style="text-align: right;padding-right: 20px; font-weight:bold;color:white;font-size:30px"></p>
+
+            <p style="text-align: right; font-weight:bold;color:white;padding-right:10px;padding-top:50px;font-size:25px">5<span style="color: rgb(241, 221, 221);"></span></p>
+                        
+                        
+                        </div> 
+
+                </div>
+            </div>
+        
+        </div>
+    
+    
+    </div>
+
+
+    <Div class="row">
+        <div class="col-sm-4"></div>
+         <div class="col-sm-8">
+            <div class="row">
+                <div class="col-sm-6">
+
+                    <br>
+                    <br>
+
+                    <img src="data:image/png;base64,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" alt="" height="150px" width="300px" style="border: 1px solid grey;">
+                    
+                    </div>
+                <div class="col-sm-6">
+                    
+                    <br>
+                    <br>
+<div class="box1" style="height: 150px; width:300px;border:0px solid ;background-color:white;border:1px solid grey">
+    
+    <p style="padding-top: 5px;padding-left:15px">New comment <span style="padding-left:65px;color:grey">21 days ago</span></p>
+
+     <p style="padding-top: 0px;padding-left:15px">New comment <span style="padding-left:65px;color:grey">21 days ago</span></p>
+
+      <p style="padding-top: 0px;padding-left:15px">New comment <span style="padding-left:65px;color:grey">21 days ago</span></p>
+
+      <p><a href="" style="padding-left: 15px;color:grey">Show all</a></p>
+
+     
+    
+    </div>
+                    
+                    
+                    </div>
+                
+                </div>
+            
+            </div>
+        
+        </Div>
+</body>
+</html>

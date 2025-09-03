@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Independence Day</title>
+<style>
+    body {
+        margin: 0;
+        background: black;
+        overflow: hidden;
+        text-align: center;
+        font-family: Arial, sans-serif;
+    }
+    .flag {
+        margin: 50px auto 20px;
+        width: 600px;
+        height: 300px;
+        border: 2px solid black;
+    }
+    .stripe {
+        height: 100px;
+        width: 100%;
+    }
+    .orange { background-color: #FF9933; }
+    .white { 
+        background-color: white; 
+        position: relative;
+    }
+    .green { background-color: #138808; }
+
+    /* Ashok Chakra */
+    .chakra {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        width: 80px;
+        height: 80px;
+    }
+    /* Text Animation */
+    .wish {
+        font-size: 40px;
+        font-weight: bold;
+        margin-top: 20px;
+        animation: glow 1.5s infinite alternate;
+    }
+    @keyframes glow {
+        0% { color: orange; text-shadow: 0 0 10px orange; }
+        50% { color: white; text-shadow: 0 0 10px white; }
+        100% { color: green; text-shadow: 0 0 10px green; }
+    }
+    /* Play Button */
+    #playBtn {
+        padding: 10px 20px;
+        font-size: 18px;
+        margin-top: 10px;
+        background: orange;
+        border: none;
+        cursor: pointer;
+        color: white;
+        border-radius: 5px;
+    }
+</style>
+</head>
+<body>
+
+<canvas id="fireworks"></canvas>
+
+<div class="flag">
+    <div class="stripe orange"></div>
+    <div class="stripe white">
+        <svg class="chakra" viewBox="0 0 512 512">
+            <circle cx="256" cy="256" r="240" stroke="#000080" stroke-width="16" fill="none"/>
+            <g stroke="#000080" stroke-width="8">
+                <line x1="256" y1="16" x2="256" y2="496"/>
+                <line x1="16" y1="256" x2="496" y2="256"/>
+                <line x1="91" y1="91" x2="421" y2="421"/>
+                <line x1="421" y1="91" x2="91" y2="421"/>
+                <line x1="256" y1="16" x2="421" y2="421"/>
+                <line x1="256" y1="16" x2="91" y2="421"/>
+                <line x1="256" y1="496" x2="421" y2="91"/>
+                <line x1="256" y1="496" x2="91" y2="91"/>
+                <!-- More spokes -->
+                <line x1="256" y1="16" x2="356" y2="496"/>
+                <line x1="256" y1="16" x2="156" y2="496"/>
+                <line x1="16" y1="256" x2="496" y2="356"/>
+                <line x1="16" y1="256" x2="496" y2="156"/>
+            </g>
+        </svg>
+    </div>
+    <div class="stripe green"></div>
+</div>
+
+<div class="wish">🇮🇳 Happy Independence Day 🇮🇳</div>
+<button id="playBtn">Play Song</button>
+
+<audio id="anthem" src="https://www.nationalanthems.info/in.mp3"></audio>
+
+<script>
+    // Play song
+    document.getElementById("playBtn").onclick = function() {
+        document.getElementById("anthem").play();
+    };
+
+    // Fireworks
+    const canvas = document.getElementById('fireworks');
+    const ctx = canvas.getContext('2d');
+    canvas.width = window.innerWidth;
+    canvas.height = window.innerHeight;
+    let particles = [];
+    function Particle(x, y, color) {
+        this.x = x;
+        this.y = y;
+        this.color = color;
+        this.radius = Math.random() * 2 + 1;
+        this.speedX = Math.random() * 4 - 2;
+        this.speedY = Math.random() * 4 - 2;
+        this.alpha = 1;
+    }
+    Particle.prototype.update = function() {
+        this.x += this.speedX;
+        this.y += this.speedY;
+        this.alpha -= 0.01;
+    };
+    Particle.prototype.draw = function() {
+        ctx.globalAlpha = this.alpha;
+        ctx.fillStyle = this.color;
+        ctx.beginPath();
+        ctx.arc(this.x, this.y, this.radius, 0, Math.PI * 2);
+        ctx.fill();
+    };
+    function createFirework() {
+        let x = Math.random() * canvas.width;
+        let y = Math.random() * canvas.height / 2;
+        let colors = ["orange", "white", "green"];
+        let color = colors[Math.floor(Math.random() * colors.length)];
+        for (let i = 0; i < 50; i++) {
+            particles.push(new Particle(x, y, color));
+        }
+    }
+    function animate() {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        particles.forEach((p, i) => {
+            p.update();
+            p.draw();
+            if (p.alpha <= 0) particles.splice(i, 1);
+        });
+        requestAnimationFrame(animate);
+    }
+    setInterval(createFirework, 500);
+    animate();
+</script>
+
+</body>
+</html>

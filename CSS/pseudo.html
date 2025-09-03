@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pseudo Class</title>
+    <style>
+       p {
+        font-size: 20px;
+        font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 
+                     'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        font-weight: 400; /* ✅ Fixed */
+       }
+       p:hover {
+        color: red;
+        cursor: pointer;
+       }
+       a:active {
+        color: red;
+       }
+       a:visited {
+        color: green;
+       }
+       input:focus {
+        background-color:bisque;
+       }
+    </style>
+</head>
+<body>
+    <p>Hello Coders</p>
+    <!-- Add some text so visited color works after clicking -->
+    <a href="1.html" target="_blank">Click Me</a> 
+
+    <!-- Removed 'disabled' so :focus works -->
+    <input type="text" placeholder="Click here to focus">
+</body>
+</html>

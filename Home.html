@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nature Website</title>
+  <link rel="stylesheet" href="Priya.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #f4fff4;
+      display: flex;
+    }
+
+    /* ===== Sidebar ===== */
+    .sidebar {
+      width: 240px;
+      height: 100vh;
+      background: linear-gradient(180deg, #1e3a8a, #142f65); /* Blue Theme */
+      color: white;
+      position: fixed;
+      top: 0;
+      left: 0;
+      padding: 20px;
+      box-shadow: 2px 0 10px rgba(0, 0, 0, 0.2);
+    }
+
+    .sidebar h2 {
+      text-align: center;
+      margin-bottom: 30px;
+      font-size: 26px;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+
+    .sidebar ul {
+      list-style: none;
+    }
+
+    .sidebar ul li {
+      margin: 12px 0;
+    }
+
+    .sidebar ul li a {
+      text-decoration: none;
+      color: white;
+      font-size: 18px;
+      padding: 12px 15px;
+      display: block;
+      border-radius: 8px;
+      transition: all 0.3s ease;
+    }
+
+    .sidebar ul li a:hover {
+      background: rgba(255, 255, 255, 0.2);
+      padding-left: 20px;
+    }
+
+    /* ===== Content ===== */
+    .content {
+      margin-left: 240px; /* sidebar ki width */
+      padding: 30px;
+      width: calc(100% - 240px);
+    }
+
+    .content h1 {
+      color: #1e3a8a;
+      margin-bottom: 15px;
+    }
+
+    .content p {
+      font-size: 18px;
+      line-height: 1.6;
+      color: #333;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Sidebar -->
+  <div class="sidebar">
+    <h2>🌿 Nature</h2>
+    <ul>
+      <li><a href="#">🏠 Home</a></li>
+      <li><a href="#">ℹ️ About Us</a></li>
+      <li><a href="#">⚙️ Our Services</a></li>
+      <li><a href="#">🖼️ Gallery</a></li>
+      <li><a href="#">🛒 Products</a></li>
+      <li><a href="#">📞 Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- Content -->
+  <div class="content">
+    <h1>Welcome to Nature Website</h1>
+    <p>
+      This is your nature-themed website with a stylish blue sidebar menu.
+      You can add images, text, and other content here to make it attractive.
+    </p>
+  </div>
+
+</body>
+</html>

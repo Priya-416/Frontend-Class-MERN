@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Website</title>
+  <link rel="stylesheet" href="Priya.css">
+
+  Font Awesome for Icons
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    .header {
+      background: #1976d2;  /* Blue navbar */
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px 40px;
+    }
+
+    .logo img {
+      height: 50px;
+    }
+
+    .menu nav {
+      display: flex;
+      list-style: none;
+      gap: 20px;
+    }
+
+    .menu nav li {
+      list-style: none;
+    }
+
+    .menu nav li a {
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    .menu nav li a:hover {
+      color: #ffeb3b;
+    }
+
+    .icon a {
+      color: white;
+      font-size: 20px;
+      margin-left: 15px;
+      transition: color 0.3s;
+    }
+
+    .icon a:hover {
+      color: #ffeb3b;
+    }
+
+    .Hero img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .slider {
+      margin: 20px auto;
+      width: 90%;
+      overflow: hidden;
+    }
+
+    .slides {
+      display: flex;
+      gap: 10px;
+    }
+
+    .slides img {
+      width: 100%;
+      max-width: 250px;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+<body>
+  <h1><center>Our Nature</center></h1>
+  
+  <!-- Navbar -->
+  <div class="header">
+    <!-- Logo -->
+    <div class="logo">
+      <img src="CSS/Images/n1.jpg" alt="Logo"> 
+    </div>
+
+    <!-- Menu -->
+    <div class="menu">
+      <nav>
+        <li><a href="Home.html">Home</a></li>
+        <li><a href="About.html">About Us</a></li>
+        <li><a href="Contact.html">Contact Us</a></li>
+        <li><a href="Services.html">Services</a></li>
+        <li><a href="Products.html">Products</a></li>
+        <li><a href="Login.html">Login</a></li>
+      </nav>
+    </div>
+
+    <!-- Social Icons -->
+    <div class="icon">
+      <!-- WhatsApp -->
+      <a href="https://wa.me/919696247645" target="_blank"><i class="fab fa-whatsapp"></i></a>
+      <!-- Facebook -->
+      <a href="https://facebook.com/" target="_blank"><i class="fab fa-facebook"></i></a>
+      <!-- Instagram -->
+      <a href="https://instagram.com/" target="_blank"><i class="fab fa-instagram"></i></a>
+      <!-- Twitter -->
+      <a href="https://twitter.com/" target="_blank"><i class="fab fa-twitter"></i></a>
+      <!-- Telegram -->
+      <a href="https://t.me/" target="_blank"><i class="fab fa-telegram"></i></a>
+    </div>
+  </div>
+
+  <!-- Hero Section -->
+  <div class="Hero">
+    <img src="CSS/Images/hero.jpg" alt="">
+  </div>
+  <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+
+  <center><h1>Slider</h1></center>
+  <div class="slider">
+    <div class="slides">
+      <img src="CSS/Images/n1.jpg" alt="">
+      <img src="CSS/Images/n2.jpg" alt="">
+      <img src="CSS/Images/n3.jpg" alt="">
+      <img src="CSS/Images/n4.jpg" alt="">
+      <img src="CSS/Images/n5.jpg" alt="">
+    </div>
+  </div>
+</body>
+</html>

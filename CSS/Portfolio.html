@@ -1,0 +1,747 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Myntra‑Style Mega Menu (Pure HTML + CSS)</title>
+  <style>
+    :root {
+      --bg: #ffffff;
+      --text: #222;
+      --muted: #777;
+      --accent: #ff3e6c;
+      /* Myntra-ish accent */
+      --dark: #1b1b1b;
+      --soft: #f6f7f9;
+      --shadow: 0 8px 24px rgba(0, 0, 0, .12);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0
+    }
+
+    body {
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, sans-serif;
+      background: var(--bg);
+      color: var(--text)
+    }
+
+    /* Header / Nav */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: #fff;
+      border-bottom: 1px solid #eee
+    }
+
+    .nav {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      padding: 10px 16px
+    }
+
+    /* Logo */
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      text-decoration: none
+    }
+
+    .logo-mark {
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      background: var(--accent);
+      display: inline-block
+    }
+
+    .logo-text {
+      font-weight: 800;
+      letter-spacing: .5px;
+      color: var(--text)
+    }
+
+    /* Search */
+    .search {
+      flex: 1;
+      position: relative;
+      display: flex
+    }
+
+    .search input {
+      flex: 1;
+      border: 1px solid #ddd;
+      border-radius: 24px;
+      padding: 10px 14px 10px 14px;
+      font-size: 14px;
+      outline: none
+    }
+
+    .search input::placeholder {
+      color: #aaa
+    }
+
+    /* Desktop menu */
+    .menu {
+      list-style: none;
+      display: flex;
+      align-items: center;
+      gap: 12px
+    }
+
+    .menu>li {
+      position: relative
+    }
+
+    .menu>li>a,
+    .menu>li>label {
+      display: block;
+      padding: 10px 12px;
+      text-decoration: none;
+      color: var(--text);
+      font-weight: 600;
+      font-size: 14px;
+      cursor: pointer;
+      border-radius: 8px
+    }
+
+    .menu>li>a:hover,
+    .menu>li>label:hover {
+      background: var(--soft)
+    }
+
+    /* Mega dropdown base */
+    .mega {
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 100%;
+      background: #fff;
+      box-shadow: var(--shadow);
+      border: 1px solid #eee;
+      border-radius: 12px;
+      margin-top: 10px;
+      display: none;
+      padding: 18px
+    }
+
+    .menu>li:hover .mega {
+      display: block
+    }
+
+    /* Mega grid */
+    .mega-grid {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(150px, 1fr));
+      gap: 20px
+    }
+
+    .mega-col h4 {
+      font-size: 13px;
+      color: var(--accent);
+      margin-bottom: 10px
+    }
+
+    .mega-col ul {
+      list-style: none
+    }
+
+    .mega-col li {
+      margin: 7px 0
+    }
+
+    .mega-col a {
+      font-size: 13px;
+      color: #444;
+      text-decoration: none
+    }
+
+    .mega-col a:hover {
+      color: var(--accent)
+    }
+
+    /* Right icons */
+    .right {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-left: auto
+    }
+
+    .icon-btn {
+      padding: 8px 10px;
+      border-radius: 8px;
+      border: 1px solid #eee;
+      background: #fff;
+      font-size: 13px
+    }
+
+    /* Mobile: hamburger */
+    #nav-toggle {
+      display: none
+    }
+
+    .hamburger {
+      display: none;
+      cursor: pointer;
+      padding: 8px 10px;
+      border-radius: 8px;
+      border: 1px solid #eee
+    }
+
+    .hamburger:after {
+      content: "☰";
+      font-size: 18px
+    }
+
+    /* Mobile menu panel */
+    .panel {
+      display: none
+    }
+
+    /* Per-item toggles for mobile (checkbox hack) */
+    .item-toggle {
+      display: none
+    }
+
+    .item-label {
+      display: none
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      .search {
+        display: none
+      }
+
+      .menu {
+        display: none
+      }
+
+      .right {
+        margin-left: 0
+      }
+
+      .hamburger {
+        display: block
+      }
+
+      #nav-toggle:checked~.panel {
+        display: block
+      }
+
+      .panel {
+        border-top: 1px solid #eee;
+        background: #fff
+      }
+
+      .panel .m-list {
+        list-style: none;
+        padding: 10px
+      }
+
+      .panel .m-list>li {
+        border-bottom: 1px solid #f0f0f0
+      }
+
+      .panel .m-list>li:last-child {
+        border-bottom: none
+      }
+
+      .panel .m-list a {
+        display: block;
+        padding: 12px 6px;
+        text-decoration: none;
+        color: var(--text);
+        font-weight: 600
+      }
+
+      /* Mobile mega as collapsible */
+      .item-label {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 12px 6px;
+        font-weight: 700;
+        cursor: pointer
+      }
+
+      .item-label span {
+        color: var(--muted);
+        font-weight: 600
+      }
+
+      .item-label::after {
+        content: "+";
+        font-weight: 800
+      }
+
+      .item-toggle:checked+.item-label::after {
+        content: "–"
+      }
+
+      .m-mega {
+        display: none;
+        padding: 8px 6px 16px 6px
+      }
+
+      .item-toggle:checked~.m-mega {
+        display: block
+      }
+
+      .m-mega-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(120px, 1fr));
+        gap: 14px
+      }
+
+      .m-mega h4 {
+        font-size: 13px;
+        color: var(--accent);
+        margin: 6px 0
+      }
+
+      .m-mega a {
+        font-size: 13px;
+        color: #444;
+        text-decoration: none
+      }
+
+      .m-mega a:hover {
+        color: var(--accent)
+      }
+    }
+
+    /* Small screens */
+    @media (max-width: 480px) {
+      .m-mega-grid {
+        grid-template-columns: 1fr
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <nav class="nav">
+      <a class="logo" href="#">
+        <span class="logo-mark" aria-hidden="true"></span>
+        <span class="logo-text">NSS Fashion</span>
+      </a>
+
+      <div class="search">
+        <input type="search" placeholder="Search for products, brands and more" aria-label="Search" />
+      </div>
+
+      <ul class="menu">
+        <!-- MEN -->
+        <li>
+          <label>Men</label>
+          <div class="mega">
+            <div class="mega-grid">
+              <div class="mega-col">
+                <h4>Topwear</h4>
+                <ul>
+                  <li><a href="#">T-Shirts</a></li>
+                  <li><a href="#">Shirts</a></li>
+                  <li><a href="#">Polos</a></li>
+                  <li><a href="#">Sweatshirts</a></li>
+                </ul>
+              </div>
+              <div class="mega-col">
+                <h4>Bottomwear</h4>
+                <ul>
+                  <li><a href="#">Jeans</a></li>
+                  <li><a href="#">Chinos</a></li>
+                  <li><a href="#">Shorts</a></li>
+                  <li><a href="#">Joggers</a></li>
+                </ul>
+              </div>
+              <div class="mega-col">
+                <h4>Footwear</h4>
+                <ul>
+                  <li><a href="#">Casual Shoes</a></li>
+                  <li><a href="#">Sports Shoes</a></li>
+                  <li><a href="#">Sandals</a></li>
+                  <li><a href="#">Flip Flops</a></li>
+                </ul>
+              </div>
+              <div class="mega-col">
+                <h4>Accessories</h4>
+                <ul>
+                  <li><a href="#">Belts</a></li>
+                  <li><a href="#">Wallets</a></li>
+                  <li><a href="#">Caps & Hats</a></li>
+                  <li><a href="#">Socks</a></li>
+                </ul>
+              </div>
+              <div class="mega-col">
+                <h4>Indian Wear</h4>
+                <ul>
+                  <li><a href="#">Kurtas</a></li>
+                  <li><a href="#">Nehru Jackets</a></li>
+                  <li><a href="#">Pyjama Sets</a></li>
+                  <li><a href="#">Sherwani</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </li>
+
+        <!-- WOMEN -->
+        <li>
+          <label>Women</label>
+          <div class="mega">
+            <div class="mega-grid">
+              <div class="mega-col">
+                <h4>Indian & Fusion</h4>
+                <ul>
+                  <li><a href="#">Kurtas & Suits</a></li>
+                  <li><a href="#">Sarees</a></li>
+                  <li><a href="#">Ethnic Dresses</a></li>
+                  <li><a href="#">Dupattas</a></li>
+                </ul>
+              </div>
+              <div class="mega-col">
+                <h4>Western Wear</h4>
+                <ul>
+                  <li><a href="#">Tops</a></li>
+                  <li><a href="#">Dresses</a></li>
+                  <li><a href="#">Jeans</a></li>
+                  <li><a href="#">Skirts</a></li>
+                </ul>
+              </div>
+              <div class="mega-col">
+                <h4>Footwear</h4>
+                <ul>
+                  <li><a href="#">Heels</a></li>
+                  <li><a href="#">Flats</a></li>
+                  <li><a href="#">Sports Shoes</a></li>
+                  <li><a href="#">Casual Shoes</a></li>
+                </ul>
+              </div>
+              <div class="mega-col">
+                <h4>Lingerie & Sleepwear</h4>
+                <ul>
+                  <li><a href="#">Bras</a></li>
+                  <li><a href="#">Briefs</a></li>
+                  <li><a href="#">Nightwear</a></li>
+                  <li><a href="#">Shapewear</a></li>
+                </ul>
+              </div>
+              <div class="mega-col">
+                <h4>Accessories</h4>
+                <ul>
+                  <li><a href="#">Bags</a></li>
+                  <li><a href="#">Jewellery</a></li>
+                  <li><a href="#">Watches</a></li>
+                  <li><a href="#">Sunglasses</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </li>
+
+        <!-- KIDS -->
+        <li>
+          <label>Kids</label>
+          <div class="mega">
+            <div class="mega-grid">
+              <div class="mega-col">
+                <h4>Boys Clothing</h4>
+                <ul>
+                  <li><a href="#">T-Shirts</a></li>
+                  <li><a href="#">Shirts</a></li>
+                  <li><a href="#">Shorts</a></li>
+                  <li><a href="#">Jeans</a></li>
+                </ul>
+              </div>
+              <div class="mega-col">
+                <h4>Girls Clothing</h4>
+                <ul>
+                  <li><a href="#">Dresses</a></li>
+                  <li><a href="#">Tops</a></li>
+                  <li><a href="#">Skirts</a></li>
+                  <li><a href="#">Leggings</a></li>
+                </ul>
+              </div>
+              <div class="mega-col">
+                <h4>Footwear</h4>
+                <ul>
+                  <li><a href="#">Casual Shoes</a></li>
+                  <li><a href="#">Sports Shoes</a></li>
+                  <li><a href="#">Sandals</a></li>
+                  <li><a href="#">Flip Flops</a></li>
+                </ul>
+              </div>
+              <div class="mega-col">
+                <h4>Infants</h4>
+                <ul>
+                  <li><a href="#">Bodysuits</a></li>
+                  <li><a href="#">Rompers</a></li>
+                  <li><a href="#">Sets</a></li>
+                  <li><a href="#">Winter Wear</a></li>
+                </ul>
+              </div>
+              <div class="mega-col">
+                <h4>Accessories</h4>
+                <ul>
+                  <li><a href="#">Bags</a></li>
+                  <li><a href="#">Caps</a></li>
+                  <li><a href="#">Socks</a></li>
+                  <li><a href="#">Belts</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </li>
+
+        <!-- HOME & LIVING -->
+        <li>
+          <label>Home & Living</label>
+          <div class="mega">
+            <div class="mega-grid">
+              <div class="mega-col">
+                <h4>Bed Linen</h4>
+                <ul>
+                  <li><a href="#">Bedsheets</a></li>
+                  <li><a href="#">Comforters</a></li>
+                  <li><a href="#">Blankets</a></li>
+                  <li><a href="#">Pillow Covers</a></li>
+                </ul>
+              </div>
+              <div class="mega-col">
+                <h4>Bath</h4>
+                <ul>
+                  <li><a href="#">Towels</a></li>
+                  <li><a href="#">Bath Rugs</a></li>
+                  <li><a href="#">Shower Curtains</a></li>
+                  <li><a href="#">Bath Accessories</a></li>
+                </ul>
+              </div>
+              <div class="mega-col">
+                <h4>Decor</h4>
+                <ul>
+                  <li><a href="#">Wall Art</a></li>
+                  <li><a href="#">Clocks</a></li>
+                  <li><a href="#">Vases</a></li>
+                  <li><a href="#">Candles</a></li>
+                </ul>
+              </div>
+              <div class="mega-col">
+                <h4>Kitchen</h4>
+                <ul>
+                  <li><a href="#">Cookware</a></li>
+                  <li><a href="#">Serveware</a></li>
+                  <li><a href="#">Storage</a></li>
+                  <li><a href="#">Kitchen Tools</a></li>
+                </ul>
+              </div>
+              <div class="mega-col">
+                <h4>Essentials</h4>
+                <ul>
+                  <li><a href="#">Cleaning</a></li>
+                  <li><a href="#">Organizers</a></li>
+                  <li><a href="#">Doormats</a></li>
+                  <li><a href="#">Laundry</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </li>
+
+        <!-- BEAUTY -->
+        <li>
+          <label>Beauty</label>
+          <div class="mega">
+            <div class="mega-grid">
+              <div class="mega-col">
+                <h4>Makeup</h4>
+                <ul>
+                  <li><a href="#">Lipstick</a></li>
+                  <li><a href="#">Foundation</a></li>
+                  <li><a href="#">Mascara</a></li>
+                  <li><a href="#">Blush</a></li>
+                </ul>
+              </div>
+              <div class="mega-col">
+                <h4>Skincare</h4>
+                <ul>
+                  <li><a href="#">Moisturizers</a></li>
+                  <li><a href="#">Sunscreens</a></li>
+                  <li><a href="#">Serums</a></li>
+                  <li><a href="#">Face Wash</a></li>
+                </ul>
+              </div>
+              <div class="mega-col">
+                <h4>Haircare</h4>
+                <ul>
+                  <li><a href="#">Shampoo</a></li>
+                  <li><a href="#">Conditioner</a></li>
+                  <li><a href="#">Styling</a></li>
+                  <li><a href="#">Hair Oils</a></li>
+                </ul>
+              </div>
+              <div class="mega-col">
+                <h4>Fragrances</h4>
+                <ul>
+                  <li><a href="#">Perfumes</a></li>
+                  <li><a href="#">Deodorants</a></li>
+                  <li><a href="#">Body Mists</a></li>
+                  <li><a href="#">Gift Sets</a></li>
+                </ul>
+              </div>
+              <div class="mega-col">
+                <h4>Men's Grooming</h4>
+                <ul>
+                  <li><a href="#">Beard Care</a></li>
+                  <li><a href="#">Shaving</a></li>
+                  <li><a href="#">Bath & Body</a></li>
+                  <li><a href="#">Combos</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </li>
+      </ul>
+
+      <div class="right">
+        <button class="icon-btn">Profile</button>
+        <button class="icon-btn">Wishlist</button>
+        <button class="icon-btn">Bag</button>
+
+        <!-- Mobile hamburger -->
+        <label class="hamburger" for="nav-toggle" aria-label="Toggle menu"></label>
+      </div>
+
+      <!-- mobile toggle checkbox -->
+      <input type="checkbox" id="nav-toggle" />
+
+    </nav>
+
+    <!-- Mobile slide-down panel with collapsible mega sections -->
+    <div class="panel">
+      <ul class="m-list">
+        <li>
+          <input class="item-toggle" type="checkbox" id="m-men" />
+          <label class="item-label" for="m-men">Men <span>Shop</span></label>
+          <div class="m-mega">
+            <div class="m-mega-grid">
+              <div>
+                <h4>Topwear</h4>
+                <a href="#">T-Shirts</a><br />
+                <a href="#">Shirts</a><br />
+                <a href="#">Polos</a><br />
+                <a href="#">Sweatshirts</a>
+              </div>
+              <div>
+                <h4>Bottomwear</h4>
+                <a href="#">Jeans</a><br />
+                <a href="#">Chinos</a><br />
+                <a href="#">Shorts</a><br />
+                <a href="#">Joggers</a>
+              </div>
+            </div>
+          </div>
+        </li>
+        <li>
+          <input class="item-toggle" type="checkbox" id="m-women" />
+          <label class="item-label" for="m-women">Women <span>Explore</span></label>
+          <div class="m-mega">
+            <div class="m-mega-grid">
+              <div>
+                <h4>Indian & Fusion</h4>
+                <a href="#">Kurtas & Suits</a><br />
+                <a href="#">Sarees</a><br />
+                <a href="#">Ethnic Dresses</a><br />
+                <a href="#">Dupattas</a>
+              </div>
+              <div>
+                <h4>Western Wear</h4>
+                <a href="#">Tops</a><br />
+                <a href="#">Dresses</a><br />
+                <a href="#">Jeans</a><br />
+                <a href="#">Skirts</a>
+              </div>
+            </div>
+          </div>
+        </li>
+        <li>
+          <input class="item-toggle" type="checkbox" id="m-kids" />
+          <label class="item-label" for="m-kids">Kids <span>New</span></label>
+          <div class="m-mega">
+            <div class="m-mega-grid">
+              <div>
+                <h4>Boys</h4>
+                <a href="#">T-Shirts</a><br />
+                <a href="#">Shirts</a><br />
+                <a href="#">Shorts</a>
+              </div>
+              <div>
+                <h4>Girls</h4>
+                <a href="#">Dresses</a><br />
+                <a href="#">Tops</a><br />
+                <a href="#">Skirts</a>
+              </div>
+            </div>
+          </div>
+        </li>
+        <li>
+          <input class="item-toggle" type="checkbox" id="m-home" />
+          <label class="item-label" for="m-home">Home & Living <span>Essentials</span></label>
+          <div class="m-mega">
+            <div class="m-mega-grid">
+              <div>
+                <h4>Bed Linen</h4>
+                <a href="#">Bedsheets</a><br />
+                <a href="#">Comforters</a>
+              </div>
+              <div>
+                <h4>Decor</h4>
+                <a href="#">Wall Art</a><br />
+                <a href="#">Vases</a>
+              </div>
+            </div>
+          </div>
+        </li>
+        <li>
+          <input class="item-toggle" type="checkbox" id="m-beauty" />
+          <label class="item-label" for="m-beauty">Beauty <span>Care</span></label>
+          <div class="m-mega">
+            <div class="m-mega-grid">
+              <div>
+                <h4>Makeup</h4>
+                <a href="#">Lipstick</a><br />
+                <a href="#">Foundation</a>
+              </div>
+              <div>
+                <h4>Skincare</h4>
+                <a href="#">Moisturizers</a><br />
+                <a href="#">Sunscreens</a>
+              </div>
+            </div>
+          </div>
+        </li>
+        <li><a href="#">Studio</a></li>
+        <li><a href="#">Offers</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main style="max-width:1200px;margin:24px auto;padding:0 16px;">
+    <h1 style="margin-bottom:8px">Demo Page</h1>
+    <p style="color:#555">Hover over the top items on desktop to see the mega dropdowns. On mobile, tap the hamburger
+      and expand sections.</p>
+    <div style="height:100vh"></div>
+  </main>
+</body>
+
+</html>

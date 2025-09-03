@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DigiCoders Building Front</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: Arial, sans-serif;
+      background: #f2f2f2;
+      padding: 20px;
+    }
+    .building {
+      max-width: 1100px;
+      margin: auto;
+      border: 3px solid #ccc;
+      background: #fff;
+      padding: 20px;
+    }
+
+    /* DigiCoders Banner */
+    .digicoders {
+      text-align: center;
+      border: 2px solid #333;
+      padding: 15px;
+      background: #fff;
+    }
+    .digicoders h1 {
+      font-size: 32px;
+      font-weight: bold;
+      color: #222;
+    }
+    .digicoders h1 span {
+      color: #00a859;
+    }
+    .digicoders p {
+      font-size: 14px;
+      margin-top: 8px;
+      color: #444;
+    }
+
+    /* Defence + Car Clinic */
+    .middle {
+      margin-top: 20px;
+    }
+    .defence {
+      border: 2px solid #c00;
+      background: #fff;
+      padding: 12px;
+      text-align: center;
+      font-weight: bold;
+      font-size: 20px;
+      margin-bottom: 10px;
+    }
+    .car-clinic {
+      background: #0077cc;
+      color: #fff;
+      padding: 18px;
+      text-align: center;
+      font-size: 26px;
+      font-weight: bold;
+      border: 2px solid #004c99;
+    }
+
+    /* Shops Row */
+    .shops {
+      display: flex;
+      gap: 15px;
+      margin-top: 20px;
+    }
+    .shop {
+      flex: 1;
+      border: 2px solid #333;
+      padding: 25px;
+      text-align: center;
+      font-size: 20px;
+      font-weight: bold;
+      background: #eee;
+    }
+    .shop:nth-child(1) {
+      background: #fafafa;
+    }
+    .shop:nth-child(2) {
+      background: #d9edf7;
+      color: #004085;
+    }
+  </style>
+</head>
+<body>
+  <div class="building">
+    <!-- DigiCoders -->
+    <div class="digicoders">
+      <h1>Digi<span>{Coders}</span> Technologies Pvt. Ltd.</h1>
+      <p>9140967607 | 6394296293 | digicoders.in | thedigicoders.com</p>
+    </div>
+
+    <!-- Defence Academy + Car Clinic -->
+    <div class="middle">
+      <div class="defence">Sandeep Sir's Doon Defence Academy (Est. 2005)</div>
+      <div class="car-clinic">Car Clinic - Bosch Car Service</div>
+    </div>
+
+    <!-- Shops -->
+    <div class="shops">
+      <div class="shop">Hair & Glow Unisex Salon</div>
+      <div class="shop">Bosch Car Service</div>
+    </div>
+  </div>
+</body>
+</html>

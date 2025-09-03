@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Naman</title>
+    <style>
+    .list li{
+     list-style: none;
+     counter-reset: step;
+     
+
+
+    }
+    .list li::before{
+        counter-increment: step;
+        content: " 🔥" counter(step) "."
+    }
+
+     
+        
+    </style>
+</head>
+<body>
+    <ol class="list">
+        <li>Naman</li>
+        <li>Java</li>
+        <li>Pratham</li>
+        <li>Prachi</li>
+    </ol>
+</body>
+</html>

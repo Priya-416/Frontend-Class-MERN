@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   
+    <title></title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: forte;
+        }
+        body{
+            background: linear-gradient(135deg,#74ebd5,#9face6);
+            display: flex;
+            height: 100vh;
+            align-items: center;
+            justify-content: center;
+        }
+        .container {
+            animation: slideUp 1s ease-in-out forwards;
+            /* opacity: 0; */
+        }
+        .signup-form{
+            background: #fff;
+            padding: 2.5rem;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            width: 350px;
+            text-align: center;
+        }
+         .signup-form h2{
+            margin-bottom: 20px;
+            color: #333;
+         }
+         .signup-form input{
+            width: 100%;
+            padding: 12px 15px;
+            margin: 10px 0;
+            border: 2px solid#ccc;
+            border-radius: 15px;
+            transition:all 0.3s ease ;
+         }
+         .signup-form button{
+                     width: 100%;
+                     padding: 12px;
+                     background: #ccc;
+                     color: white;
+                     border-radius: 8px;
+                     cursor: pointer;
+                     margin-top: 10px;
+                     transition:background 0.3s ease;
+         }
+         .Login-link{
+                   margin-top: 15px;
+                   font-size: 0.9em;
+         }
+         .Login-link a{
+            color: red;
+            text-decoration: none;
+
+         }
+
+     
+    </style>
+</head>
+<body>
+    <div class="container">
+        <form class="signup-form">
+            <h2>Sign up</h2>
+            <input type="text" placeholder="Full Name" required>
+            <br><br>
+            <input type="email" placeholder="Email Address" required>
+            <br><br>
+            <input type="Password" placeholder="Password" required>
+            
+           
+            <br><br>
+            <button type="submit">Create Account</button>
+            <br><br>
+            <p class="Login-link">Already Have An Account?<a href="#">Log In</a></p>
+        </form>
+    </div>
+</body>
+</html>

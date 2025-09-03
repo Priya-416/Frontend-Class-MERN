@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu</title>
+    <style>
+        * {
+            margin: 0px;
+            padding: 0px;
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        ul li {
+            height: 50px;
+            width: 300px;
+            background: white;
+            float: left;
+            text-align: center;
+        }
+
+        ul li a {
+            text-decoration: none;
+            line-height: 50px;
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        ul li a:hover {
+            background: white;
+            color: red;
+            display: block;
+        }
+
+        ul ul {
+            display: none;
+        }
+
+        ul li:hover>ul {
+            display: block;
+        }
+
+        ul ul ul {
+            margin-left: 150px;
+        }
+    </style>
+</head>
+
+<body>
+    <ul>
+        <li><a href="http://127.0.0.1:5500/12.html">HOME</a></li>
+        <li><a href="http://127.0.0.1:5500/audio.html">ABOUT US</a></li>
+        <li><a href="">SERVICES</a>
+
+            <ul>
+                <li><a href="">SERVICE ONE</a></li>
+                <li><a href="">SERVICE TWO</a></li>
+                <li><a href="">SERVICE THREE</a></li>
+                <li><a href="">SERVICE FOUR</a>
+
+                    <ul>
+                        <li><a href="">SERVICE ONE</a></li>
+                        <li><a href="">SERVICE TWO</a></li>
+                        <li><a href="">SERVICE THREE</a></li>
+                        <li><a href="">SERVICE FOUR</a>
+
+
+                            <ul>
+                                <li><a href="">SERVICE ONE</a></li>
+                                <li><a href="">SERVICE TWO</a></li>
+                                <li><a href="">SERVICE THREE</a></li>
+                                <li><a href="">SERVICE FOUR</a></li>
+                                <li><a href="">SERVICE FIVE</a></li>
+
+                            </ul>
+                        </li>
+
+
+                    </ul>
+                </li>
+
+            </ul>
+        </li>
+    </ul>
+    </li>
+    <ul>
+        <li><a href="">PORTFOLIO</a></li>
+    </ul>
+    </ul>
+</body>
+
+</html>

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .mydiv{
+            height: 100px;
+            width: 100px;
+            background-color: red;
+            animation-name: myd;
+            animation-duration: 3s;
+            animation-iteration-count: infinite;
+        }
+        @keyframes myd{
+            /* from{
+              
+            }
+            to{
+                background-color: yellow;
+            } */
+
+            0%{
+                   background-color: green;
+                 
+            }
+            20%{
+  background-color: aqua;
+            }
+            40%{
+  background-color: blue;
+    transform: rotate(250deg);
+            }
+            60%{
+  background-color: violet;
+            }
+            80%{
+  background-color:pink;
+            }
+            100%{
+                       background-color: forestgreen;
+            }
+        }
+
+    </style>
+</head>
+<body>
+    <div class="mydiv"></div>
+</body>
+</html>

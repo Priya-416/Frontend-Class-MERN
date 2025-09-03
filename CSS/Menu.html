@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <title>Menu</title>
+ <style>
+   body{
+    margin: 0px;
+    font-family: forte;
+    background:#f4f4f4;
+   }
+   nav{
+    background: #333;
+    padding: 10px 0;
+    display: flex;
+    justify-content: center;
+    width: 100%;
+   }
+   .Menu{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    margin: 0;
+   }
+   .Menu li{
+    margin: 0 20px;
+  
+   }
+
+   .Menu a{
+    color: white;
+    text-decoration: none;
+    font-size: 25px;
+    padding: 8px 12px;
+    transition: background-color 0.3s,color 0.3s;
+   }
+  .Menu a:hover{
+    background: pink;
+    border-radius: 4px;
+  }
+  @media(max-width:600px){
+    .Menu{
+        flex-direction: column;
+        align-items: center;
+    }
+    .Menu li{
+        margin: 10px 0;
+    }
+  }
+ </style>
+</head>
+<body>
+   <nav>
+    <ul class="Menu">
+        
+        <li><a href="">Home</a></li>
+        <li><a href="">About Us</a></li>
+        <li><a href="">Services</a></li>
+        <li><a href="">Contact</a></li>
+       
+    </ul>
+     </nav>
+</body>
+</html>

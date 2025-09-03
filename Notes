@@ -1,0 +1,51 @@
+  style="list-style-type: square;"circle; lower-alpha upper alpha; lower-roman;upper roman; none; 
+  start="50"
+  Type="A"
+  line-height;
+  type=a start="5"
+  reversed
+  <fieldset></fieldset>
+  <datalist></datalist>
+  <legend></legend>
+  <!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WebPage</title>
+</head>
+<body>
+    <fieldset>
+        <legend>Technology</legend>
+        <label for="fname">First_Name</label>
+        <input type="text" id="fname" name="fname">
+        <br><br>
+        <label for="lname">Last_Name</label>
+        <input type="text" id="lname" name="lname">
+    </fieldset>
+</body>
+</html> -->
+
+
+
+Border Property
+ background-color: pink;
+                border-radius: 70%;
+                border: 5px solid ;
+                border: 5px dotted;
+                border: 5px dashed;
+                border: 5px ridge;
+                border: 5px groove;
+                border: 5px inset;
+                border: 5px outset;
+                border: 5px double blue;
+                border-color: blueviolet;
+                border-top: 10px solid black;
+                border-bottom: 7px solid blue;
+                border-left:8px solid green ;
+                border-right: 10px solid blueviolet;
+                border-width:4px 7px 8px 9px ;
+                border-style: solid dotted solid dashed;
+                border-color: blue green orange red aqua purple;
+                 transform: rotate(360deg);
+           transform: skew(20deg);

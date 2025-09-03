@@ -1,0 +1,47 @@
+.container{
+    height: 800px;
+    width: 800px;
+    background-color: aqua;
+
+}
+.box1,.box3{
+    height: 300px;
+    width: 100%;
+    background-color: bisque;
+}
+.box2{
+  height: 200px;
+  width: 100%;
+  background-color: red;
+}
+.A{
+     
+     height: 100%;
+     width: 300px;
+     background-color: green;
+     float: left;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+ }
+  .P1 {
+     height: 100%;
+     width: 200px;
+     background-color: white;
+     float: left;
+     margin-top: 20px;
+     margin-bottom: 20px;
+    
+ }
+ .B {
+     height: 100%;
+     width: 300px;
+     background-color: yellow;
+     float: left;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+ }
+
+    
+
